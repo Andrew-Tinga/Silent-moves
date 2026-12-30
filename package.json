@@ -1,0 +1,14 @@
+{
+  "name": "silent-moves",
+  "version": "1.0.0",
+  "description": "Silent Moves School Management System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "firebase-admin": "^14.7.0"
+  }
+}
