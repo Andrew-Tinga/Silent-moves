@@ -42,5 +42,4 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 console.log("Silent Moves navigation loaded!");
-0
 

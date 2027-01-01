@@ -22,5 +22,4 @@ console.log("Silent Moves Firebase connected!");
 console.log("Firebase app initialized:", app.name);
 console.log("Firestore initialized:", !!db);
 console.log("Authentication initialized:", !!auth);
-0
 
